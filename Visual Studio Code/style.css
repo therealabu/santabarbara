@@ -1,0 +1,30 @@
+body {
+    background: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+img {
+    display: block;
+    margin: 20px auto;
+}
+.neon-anim {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
+    animation: neonPulse 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes neonPulse {
+    from {
+        text-shadow:
+            0 0 5px #00eaff,
+            0 0 10px #00eaff,
+            0 0 20px #00eaff;
+    }
+    to {
+        text-shadow:
+            0 0 20px #00eaff,
+            0 0 40px #00eaff,
+            0 0 60px #00eaff;
+    }
+}
